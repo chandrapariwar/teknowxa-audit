@@ -1,0 +1,106 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/teknowxa_audit
+    username: postgres
+    password: pass1234
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false
+
+  flyway:
+    enabled: false
+
+# JWT Configuration
+# JWT Configuration
+jwt:
+  secret: a1B2c3D4e5F6g7H8i9J0k1L2m3N4o5P6q7R8s9T0u1V2w3X4y5Z6A7B8C9D0
+  expiration: 86400000
+  refresh-expiration: 604800000
+
+# MinIO Configuration
+minio:
+  endpoint: http://localhost:9000
+  access-key: minioadmin
+  secret-key: minioadmin
+  bucket-name: teknowxa-audit
+
+logging:
+  level:
+    com.teknowxa.audit: DEBUG
+
+
+
+
+#spring:
+#  datasource:
+#    url: jdbc:postgresql://localhost:5432/teknowxa_audit
+#    username: postgres
+#    password: pass1234
+#    driver-class-name: org.postgresql.Driver
+#
+#  jpa:
+#    hibernate:
+#      ddl-auto: none
+#    show-sql: true
+#    properties:
+#      hibernate:
+#        format_sql: true
+#    open-in-view: false
+#
+#  flyway:
+#    enabled: true
+#    baseline-on-migrate: true
+#    validate-on-migrate: false
+#
+## JWT Configuration for dev profile
+#jwt:
+#  secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+#  expiration: 86400000
+#  refresh-expiration: 604800000
+#
+#logging:
+#  level:
+#    com.teknowxa.audit: DEBUG
+
+
+
+
+
+
+
+
+
+
+
+
+#spring:
+#  datasource:
+#    url: jdbc:postgresql://localhost:5432/teknowxa_audit
+#    username: postgres
+#    password: pass1234
+#    driver-class-name: org.postgresql.Driver
+#
+#  jpa:
+#    hibernate:
+#      ddl-auto: none  # Disable validation for development
+#    show-sql: true
+#    properties:
+#      hibernate:
+#        format_sql: true
+#    open-in-view: false
+#
+#  flyway:
+#    enabled: true
+#    baseline-on-migrate: true
+#    validate-on-migrate: false
+#
+#logging:
+#  level:
+#    com.teknowxa.audit: DEBUG

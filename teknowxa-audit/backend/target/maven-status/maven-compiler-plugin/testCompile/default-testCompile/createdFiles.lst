@@ -1,0 +1,5 @@
+com\teknowxa\audit\controller\UserController.class
+com\teknowxa\audit\security\JwtServiceTest.class
+com\teknowxa\audit\service\AuthServiceTest.class
+com\teknowxa\audit\service\UserServiceTest.class
+com\teknowxa\audit\controller\AuthControllerTest.class

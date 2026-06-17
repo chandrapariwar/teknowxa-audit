@@ -1,0 +1,551 @@
+Folder PATH listing
+Volume serial number is 000000AF B0A0:17B1
+F:.
+¦   allfiles.txt
+¦   docker-compose.yml
+¦   full_list.txt
+¦   myproject_structure.txt
+¦   structure.txt
+¦   
++---backend
+¦   ¦   Dockerfile
+¦   ¦   hs_err_pid11940.log
+¦   ¦   pom.xml
+¦   ¦   run
+¦   ¦   
+¦   +---src
+¦   ¦   +---main
+¦   ¦   ¦   +---java
+¦   ¦   ¦   ¦   ¦   TestPass.java
+¦   ¦   ¦   ¦   ¦   
+¦   ¦   ¦   ¦   +---com
+¦   ¦   ¦   ¦       +---teknowxa
+¦   ¦   ¦   ¦           +---audit
+¦   ¦   ¦   ¦               ¦   AuditApplication.java
+¦   ¦   ¦   ¦               ¦   
+¦   ¦   ¦   ¦               +---config
+¦   ¦   ¦   ¦               ¦       ApiLoggingFilter.java
+¦   ¦   ¦   ¦               ¦       AppConfig.java
+¦   ¦   ¦   ¦               ¦       DataInitializer.java
+¦   ¦   ¦   ¦               ¦       MailConfig.java
+¦   ¦   ¦   ¦               ¦       RabbitMQConfig.java
+¦   ¦   ¦   ¦               ¦       RedisConfig.java
+¦   ¦   ¦   ¦               ¦       SecurityConfig.java
+¦   ¦   ¦   ¦               ¦       WebSocketConfig.java
+¦   ¦   ¦   ¦               ¦       
+¦   ¦   ¦   ¦               +---controller
+¦   ¦   ¦   ¦               ¦       AIController.java
+¦   ¦   ¦   ¦               ¦       ApiMonitorController.java
+¦   ¦   ¦   ¦               ¦       AuditLogController.java
+¦   ¦   ¦   ¦               ¦       AuthController.java
+¦   ¦   ¦   ¦               ¦       CompanyController.java
+¦   ¦   ¦   ¦               ¦       DashboardController.java
+¦   ¦   ¦   ¦               ¦       FindingController.java
+¦   ¦   ¦   ¦               ¦       MedicalReportController.java
+¦   ¦   ¦   ¦               ¦       MonitoringController.java
+¦   ¦   ¦   ¦               ¦       NotificationWebSocketController.java
+¦   ¦   ¦   ¦               ¦       PasswordFixController.java
+¦   ¦   ¦   ¦               ¦       ReportController.java
+¦   ¦   ¦   ¦               ¦       ReportExportController.java
+¦   ¦   ¦   ¦               ¦       RevenueController.java
+¦   ¦   ¦   ¦               ¦       RoleController.java
+¦   ¦   ¦   ¦               ¦       RulesController.java
+¦   ¦   ¦   ¦               ¦       SecurityEventController.java
+¦   ¦   ¦   ¦               ¦       SettingsController.java
+¦   ¦   ¦   ¦               ¦       SubscriptionController.java
+¦   ¦   ¦   ¦               ¦       SupportController.java
+¦   ¦   ¦   ¦               ¦       UserController.java
+¦   ¦   ¦   ¦               ¦       
+¦   ¦   ¦   ¦               +---dto
+¦   ¦   ¦   ¦               ¦   ¦   CompanyDTO.java
+¦   ¦   ¦   ¦               ¦   ¦   
+¦   ¦   ¦   ¦               ¦   +---request
+¦   ¦   ¦   ¦               ¦   ¦       ChangePasswordRequest.java
+¦   ¦   ¦   ¦               ¦   ¦       CreateRuleRequest.java
+¦   ¦   ¦   ¦               ¦   ¦       ExportRequest.java
+¦   ¦   ¦   ¦               ¦   ¦       LoginRequest.java
+¦   ¦   ¦   ¦               ¦   ¦       RegisterRequest.java
+¦   ¦   ¦   ¦               ¦   ¦       RoleRequest.java
+¦   ¦   ¦   ¦               ¦   ¦       UpdateProfileRequest.java
+¦   ¦   ¦   ¦               ¦   ¦       
+¦   ¦   ¦   ¦               ¦   +---response
+¦   ¦   ¦   ¦               ¦           ApiResponse.java
+¦   ¦   ¦   ¦               ¦           AuthResponse.java
+¦   ¦   ¦   ¦               ¦           DashboardStatsResponse.java
+¦   ¦   ¦   ¦               ¦           UserResponse.java
+¦   ¦   ¦   ¦               ¦           
+¦   ¦   ¦   ¦               +---entity
+¦   ¦   ¦   ¦               ¦       Address.java
+¦   ¦   ¦   ¦               ¦       ApiLog.java
+¦   ¦   ¦   ¦               ¦       AuditFinding.java
+¦   ¦   ¦   ¦               ¦       AuditLog.java
+¦   ¦   ¦   ¦               ¦       AuditRule.java
+¦   ¦   ¦   ¦               ¦       Company.java
+¦   ¦   ¦   ¦               ¦       FindingHistory.java
+¦   ¦   ¦   ¦               ¦       MedicalReport.java
+¦   ¦   ¦   ¦               ¦       Notification.java
+¦   ¦   ¦   ¦               ¦       Permission.java
+¦   ¦   ¦   ¦               ¦       Revenue.java
+¦   ¦   ¦   ¦               ¦       Role.java
+¦   ¦   ¦   ¦               ¦       SecurityEvent.java
+¦   ¦   ¦   ¦               ¦       Subscription.java
+¦   ¦   ¦   ¦               ¦       SubscriptionInfo.java
+¦   ¦   ¦   ¦               ¦       SystemSetting.java
+¦   ¦   ¦   ¦               ¦       Ticket.java
+¦   ¦   ¦   ¦               ¦       TicketMessage.java
+¦   ¦   ¦   ¦               ¦       User.java
+¦   ¦   ¦   ¦               ¦       
+¦   ¦   ¦   ¦               +---exception
+¦   ¦   ¦   ¦               ¦       AuditException.java
+¦   ¦   ¦   ¦               ¦       DuplicateResourceException.java
+¦   ¦   ¦   ¦               ¦       GlobalExceptionHandler.java
+¦   ¦   ¦   ¦               ¦       ResourceNotFoundException.java
+¦   ¦   ¦   ¦               ¦       
+¦   ¦   ¦   ¦               +---messaging
+¦   ¦   ¦   ¦               +---repository
+¦   ¦   ¦   ¦               ¦       ApiLogRepository.java
+¦   ¦   ¦   ¦               ¦       AuditFindingRepository.java
+¦   ¦   ¦   ¦               ¦       AuditLogRepository.java
+¦   ¦   ¦   ¦               ¦       AuditRuleRepository.java
+¦   ¦   ¦   ¦               ¦       CompanyRepository.java
+¦   ¦   ¦   ¦               ¦       MedicalReportRepository.java
+¦   ¦   ¦   ¦               ¦       NotificationRepository.java
+¦   ¦   ¦   ¦               ¦       PermissionRepository.java
+¦   ¦   ¦   ¦               ¦       RevenueRepository.java
+¦   ¦   ¦   ¦               ¦       RoleRepository.java
+¦   ¦   ¦   ¦               ¦       SecurityEventRepository.java
+¦   ¦   ¦   ¦               ¦       SubscriptionRepository.java
+¦   ¦   ¦   ¦               ¦       SystemSettingRepository.java
+¦   ¦   ¦   ¦               ¦       TicketRepository.java
+¦   ¦   ¦   ¦               ¦       UserRepository.java
+¦   ¦   ¦   ¦               ¦       
+¦   ¦   ¦   ¦               +---scheduler
+¦   ¦   ¦   ¦               +---security
+¦   ¦   ¦   ¦               ¦       JwtAuthenticationFilter.java
+¦   ¦   ¦   ¦               ¦       JwtService.java
+¦   ¦   ¦   ¦               ¦       
+¦   ¦   ¦   ¦               +---service
+¦   ¦   ¦   ¦               ¦       ApiMonitorService.java
+¦   ¦   ¦   ¦               ¦       AuditLogService.java
+¦   ¦   ¦   ¦               ¦       AuthService.java
+¦   ¦   ¦   ¦               ¦       CompanyService.java
+¦   ¦   ¦   ¦               ¦       CustomUserDetailsService.java
+¦   ¦   ¦   ¦               ¦       DashboardService.java
+¦   ¦   ¦   ¦               ¦       EmailService.java
+¦   ¦   ¦   ¦               ¦       FindingService.java
+¦   ¦   ¦   ¦               ¦       MedicalReportService.java
+¦   ¦   ¦   ¦               ¦       NotificationService.java
+¦   ¦   ¦   ¦               ¦       ReportExportService.java
+¦   ¦   ¦   ¦               ¦       ReportService.java
+¦   ¦   ¦   ¦               ¦       RoleService.java
+¦   ¦   ¦   ¦               ¦       RulesEngineService.java
+¦   ¦   ¦   ¦               ¦       SecurityEventService.java
+¦   ¦   ¦   ¦               ¦       SettingsService.java
+¦   ¦   ¦   ¦               ¦       UserService.java
+¦   ¦   ¦   ¦               ¦       
+¦   ¦   ¦   ¦               +---util
+¦   ¦   ¦   ¦               +---websocket
+¦   ¦   ¦   ¦                       NotificationWebSocketHandler.java
+¦   ¦   ¦   ¦                       
+¦   ¦   ¦   +---resources
+¦   ¦   ¦       ¦   application-dev.yml
+¦   ¦   ¦       ¦   application.yml
+¦   ¦   ¦       ¦   
+¦   ¦   ¦       +---db
+¦   ¦   ¦       ¦   +---migration
+¦   ¦   ¦       ¦           V1__create_audit_rules.sql
+¦   ¦   ¦       ¦           V2__alter_audit_rules.sql
+¦   ¦   ¦       ¦           V2__create_system_settings.sql
+¦   ¦   ¦       ¦           V3__create_api_logs_table.sql
+¦   ¦   ¦       ¦           V4__enable_pgcrypto_and_convert_uuid.sql
+¦   ¦   ¦       ¦           
+¦   ¦   ¦       +---templates
+¦   ¦   ¦               password-reset-email.html
+¦   ¦   ¦               welcome-email.html
+¦   ¦   ¦               
+¦   ¦   +---test
+¦   ¦       +---java
+¦   ¦           +---com
+¦   ¦               +---teknowxa
+¦   ¦                   +---audit
+¦   ¦                       +---controller
+¦   ¦                       ¦       AuthControllerTest.java
+¦   ¦                       ¦       UserController.java
+¦   ¦                       ¦       
+¦   ¦                       +---repository
+¦   ¦                       +---security
+¦   ¦                       ¦       JwtServiceTest.java
+¦   ¦                       ¦       
+¦   ¦                       +---service
+¦   ¦                               AuthServiceTest.java
+¦   ¦                               UserServiceTest.java
+¦   ¦                               
+¦   +---target
+¦       +---classes
+¦       ¦   ¦   application-dev.yml
+¦       ¦   ¦   application.yml
+¦       ¦   ¦   TestPass.class
+¦       ¦   ¦   
+¦       ¦   +---com
+¦       ¦   ¦   +---teknowxa
+¦       ¦   ¦       +---audit
+¦       ¦   ¦           ¦   AuditApplication.class
+¦       ¦   ¦           ¦   
+¦       ¦   ¦           +---config
+¦       ¦   ¦           ¦       ApiLoggingFilter.class
+¦       ¦   ¦           ¦       AppConfig.class
+¦       ¦   ¦           ¦       DataInitializer.class
+¦       ¦   ¦           ¦       MailConfig.class
+¦       ¦   ¦           ¦       RabbitMQConfig.class
+¦       ¦   ¦           ¦       RedisConfig.class
+¦       ¦   ¦           ¦       SecurityConfig.class
+¦       ¦   ¦           ¦       WebSocketConfig.class
+¦       ¦   ¦           ¦       
+¦       ¦   ¦           +---controller
+¦       ¦   ¦           ¦       AIController$AIJob.class
+¦       ¦   ¦           ¦       AIController.class
+¦       ¦   ¦           ¦       ApiMonitorController.class
+¦       ¦   ¦           ¦       AuditLogController.class
+¦       ¦   ¦           ¦       AuthController.class
+¦       ¦   ¦           ¦       CompanyController.class
+¦       ¦   ¦           ¦       DashboardController.class
+¦       ¦   ¦           ¦       FindingController.class
+¦       ¦   ¦           ¦       MedicalReportController.class
+¦       ¦   ¦           ¦       MonitoringController.class
+¦       ¦   ¦           ¦       NotificationWebSocketController.class
+¦       ¦   ¦           ¦       PasswordFixController.class
+¦       ¦   ¦           ¦       ReportController.class
+¦       ¦   ¦           ¦       ReportExportController.class
+¦       ¦   ¦           ¦       RevenueController.class
+¦       ¦   ¦           ¦       RoleController.class
+¦       ¦   ¦           ¦       RulesController.class
+¦       ¦   ¦           ¦       SecurityEventController.class
+¦       ¦   ¦           ¦       SettingsController.class
+¦       ¦   ¦           ¦       SubscriptionController.class
+¦       ¦   ¦           ¦       SupportController.class
+¦       ¦   ¦           ¦       UserController.class
+¦       ¦   ¦           ¦       
+¦       ¦   ¦           +---dto
+¦       ¦   ¦           ¦   ¦   CompanyDTO$CompanyDTOBuilder.class
+¦       ¦   ¦           ¦   ¦   CompanyDTO.class
+¦       ¦   ¦           ¦   ¦   
+¦       ¦   ¦           ¦   +---request
+¦       ¦   ¦           ¦   ¦       ChangePasswordRequest.class
+¦       ¦   ¦           ¦   ¦       CreateRuleRequest.class
+¦       ¦   ¦           ¦   ¦       ExportRequest.class
+¦       ¦   ¦           ¦   ¦       LoginRequest.class
+¦       ¦   ¦           ¦   ¦       RegisterRequest.class
+¦       ¦   ¦           ¦   ¦       RoleRequest$RoleRequestBuilder.class
+¦       ¦   ¦           ¦   ¦       RoleRequest.class
+¦       ¦   ¦           ¦   ¦       UpdateProfileRequest.class
+¦       ¦   ¦           ¦   ¦       
+¦       ¦   ¦           ¦   +---response
+¦       ¦   ¦           ¦           ApiResponse$ApiResponseBuilder.class
+¦       ¦   ¦           ¦           ApiResponse.class
+¦       ¦   ¦           ¦           AuthResponse$AuthResponseBuilder.class
+¦       ¦   ¦           ¦           AuthResponse.class
+¦       ¦   ¦           ¦           DashboardStatsResponse$DashboardStatsResponseBuilder.class
+¦       ¦   ¦           ¦           DashboardStatsResponse.class
+¦       ¦   ¦           ¦           UserResponse$UserResponseBuilder.class
+¦       ¦   ¦           ¦           UserResponse.class
+¦       ¦   ¦           ¦           
+¦       ¦   ¦           +---entity
+¦       ¦   ¦           ¦       Address.class
+¦       ¦   ¦           ¦       ApiLog$ApiLogBuilder.class
+¦       ¦   ¦           ¦       ApiLog.class
+¦       ¦   ¦           ¦       AuditFinding$AuditFindingBuilder.class
+¦       ¦   ¦           ¦       AuditFinding$FindingStatus.class
+¦       ¦   ¦           ¦       AuditFinding$Severity.class
+¦       ¦   ¦           ¦       AuditFinding.class
+¦       ¦   ¦           ¦       AuditLog$AuditAction.class
+¦       ¦   ¦           ¦       AuditLog$AuditLogBuilder.class
+¦       ¦   ¦           ¦       AuditLog$AuditStatus.class
+¦       ¦   ¦           ¦       AuditLog.class
+¦       ¦   ¦           ¦       AuditRule$AuditRuleBuilder.class
+¦       ¦   ¦           ¦       AuditRule.class
+¦       ¦   ¦           ¦       Company.class
+¦       ¦   ¦           ¦       FindingHistory$FindingHistoryBuilder.class
+¦       ¦   ¦           ¦       FindingHistory.class
+¦       ¦   ¦           ¦       MedicalReport$MedicalReportBuilder.class
+¦       ¦   ¦           ¦       MedicalReport$MedicalReportStatus.class
+¦       ¦   ¦           ¦       MedicalReport.class
+¦       ¦   ¦           ¦       Notification$NotificationBuilder.class
+¦       ¦   ¦           ¦       Notification$NotificationType.class
+¦       ¦   ¦           ¦       Notification.class
+¦       ¦   ¦           ¦       Permission$PermissionBuilder.class
+¦       ¦   ¦           ¦       Permission.class
+¦       ¦   ¦           ¦       Revenue.class
+¦       ¦   ¦           ¦       Role$RoleBuilder.class
+¦       ¦   ¦           ¦       Role.class
+¦       ¦   ¦           ¦       SecurityEvent$SecurityEventBuilder.class
+¦       ¦   ¦           ¦       SecurityEvent$SecurityEventType.class
+¦       ¦   ¦           ¦       SecurityEvent.class
+¦       ¦   ¦           ¦       Subscription.class
+¦       ¦   ¦           ¦       SubscriptionInfo.class
+¦       ¦   ¦           ¦       SystemSetting$SystemSettingBuilder.class
+¦       ¦   ¦           ¦       SystemSetting.class
+¦       ¦   ¦           ¦       Ticket.class
+¦       ¦   ¦           ¦       TicketMessage.class
+¦       ¦   ¦           ¦       User$UserBuilder.class
+¦       ¦   ¦           ¦       User.class
+¦       ¦   ¦           ¦       
+¦       ¦   ¦           +---exception
+¦       ¦   ¦           ¦       AuditException.class
+¦       ¦   ¦           ¦       DuplicateResourceException.class
+¦       ¦   ¦           ¦       GlobalExceptionHandler.class
+¦       ¦   ¦           ¦       ResourceNotFoundException.class
+¦       ¦   ¦           ¦       
+¦       ¦   ¦           +---repository
+¦       ¦   ¦           ¦       ApiLogRepository.class
+¦       ¦   ¦           ¦       AuditFindingRepository.class
+¦       ¦   ¦           ¦       AuditLogRepository.class
+¦       ¦   ¦           ¦       AuditRuleRepository.class
+¦       ¦   ¦           ¦       CompanyRepository.class
+¦       ¦   ¦           ¦       MedicalReportRepository.class
+¦       ¦   ¦           ¦       NotificationRepository.class
+¦       ¦   ¦           ¦       PermissionRepository.class
+¦       ¦   ¦           ¦       RevenueRepository.class
+¦       ¦   ¦           ¦       RoleRepository.class
+¦       ¦   ¦           ¦       SecurityEventRepository.class
+¦       ¦   ¦           ¦       SubscriptionRepository.class
+¦       ¦   ¦           ¦       SystemSettingRepository.class
+¦       ¦   ¦           ¦       TicketRepository.class
+¦       ¦   ¦           ¦       UserRepository.class
+¦       ¦   ¦           ¦       
+¦       ¦   ¦           +---security
+¦       ¦   ¦           ¦       JwtAuthenticationFilter.class
+¦       ¦   ¦           ¦       JwtService.class
+¦       ¦   ¦           ¦       
+¦       ¦   ¦           +---service
+¦       ¦   ¦           ¦       ApiMonitorService.class
+¦       ¦   ¦           ¦       AuditLogService.class
+¦       ¦   ¦           ¦       AuthService$AuditTokenException.class
+¦       ¦   ¦           ¦       AuthService.class
+¦       ¦   ¦           ¦       CompanyService.class
+¦       ¦   ¦           ¦       CustomUserDetailsService.class
+¦       ¦   ¦           ¦       DashboardService.class
+¦       ¦   ¦           ¦       EmailService.class
+¦       ¦   ¦           ¦       FindingService$CreateFindingRequest.class
+¦       ¦   ¦           ¦       FindingService.class
+¦       ¦   ¦           ¦       MedicalReportService.class
+¦       ¦   ¦           ¦       NotificationService.class
+¦       ¦   ¦           ¦       ReportExportService.class
+¦       ¦   ¦           ¦       ReportService.class
+¦       ¦   ¦           ¦       RoleService.class
+¦       ¦   ¦           ¦       RulesEngineService.class
+¦       ¦   ¦           ¦       SecurityEventService.class
+¦       ¦   ¦           ¦       SettingsService.class
+¦       ¦   ¦           ¦       UserService$UpdateUserRequest.class
+¦       ¦   ¦           ¦       UserService.class
+¦       ¦   ¦           ¦       
+¦       ¦   ¦           +---websocket
+¦       ¦   ¦                   NotificationWebSocketHandler.class
+¦       ¦   ¦                   
+¦       ¦   +---db
+¦       ¦   ¦   +---migration
+¦       ¦   ¦           V1__create_audit_rules.sql
+¦       ¦   ¦           V2__alter_audit_rules.sql
+¦       ¦   ¦           V2__create_system_settings.sql
+¦       ¦   ¦           V3__create_api_logs_table.sql
+¦       ¦   ¦           V4__enable_pgcrypto_and_convert_uuid.sql
+¦       ¦   ¦           
+¦       ¦   +---templates
+¦       ¦           password-reset-email.html
+¦       ¦           welcome-email.html
+¦       ¦           
+¦       +---generated-sources
+¦       ¦   +---annotations
+¦       +---generated-test-sources
+¦       ¦   +---test-annotations
+¦       +---maven-status
+¦       ¦   +---maven-compiler-plugin
+¦       ¦       +---compile
+¦       ¦       ¦   +---default-compile
+¦       ¦       ¦           createdFiles.lst
+¦       ¦       ¦           inputFiles.lst
+¦       ¦       ¦           
+¦       ¦       +---testCompile
+¦       ¦           +---default-testCompile
+¦       ¦                   createdFiles.lst
+¦       ¦                   inputFiles.lst
+¦       ¦                   
+¦       +---test-classes
+¦           +---com
+¦               +---teknowxa
+¦                   +---audit
+¦                       +---controller
+¦                       ¦       AuthControllerTest.class
+¦                       ¦       UserController.class
+¦                       ¦       
+¦                       +---security
+¦                       ¦       JwtServiceTest.class
+¦                       ¦       
+¦                       +---service
+¦                               AuthServiceTest.class
+¦                               UserServiceTest.class
+¦                               
++---frontend
+¦   ¦   .env.local
+¦   ¦   .gitignore
+¦   ¦   cd
+¦   ¦   dir
+¦   ¦   frontend_structure.txt
+¦   ¦   npm
+¦   ¦   package.json
+¦   ¦   playwright.config.ts
+¦   ¦   res.json())
+¦   ¦   rmdir
+¦   ¦   tailwind.config.js
+¦   ¦   tsconfig.json
+¦   ¦   type
+¦   ¦   
+¦   +---.github
+¦   ¦   +---workflows
+¦   ¦           playwright.yml
+¦   ¦           
+¦   +---e2e
+¦   ¦       example.spec.ts
+¦   ¦       
+¦   +---node_modules
+¦   ¦   +---bufferutil
+¦   ¦       +---prebuilds
+¦   ¦           +---win32-x64
+¦   ¦                   bufferutil.node
+¦   ¦                   
+¦   +---playwright-report
+¦   ¦   ¦   index.html
+¦   ¦   ¦   
+¦   ¦   +---data
+¦   ¦           235dded3a3760f452e52f09ce408a14554a85b24.md
+¦   ¦           6ecfd660c3a4ea66bfd2de30c1074255307306ef.md
+¦   ¦           7d8414b17519c6bf29a724b574b37d8422395bf4.md
+¦   ¦           9599a20dd11de11e5fab7c574e7294e49a238c84.md
+¦   ¦           fb4918d1a04512aadf33486802a99addb0f5548b.md
+¦   ¦           fbd0593d05489b381d43dbb9453a968275441c5e.md
+¦   ¦           
+¦   +---public
+¦   ¦       index.html
+¦   ¦       
+¦   +---src
+¦   ¦   ¦   App.tsx
+¦   ¦   ¦   index.css
+¦   ¦   ¦   index.tsx
+¦   ¦   ¦   setupTests.ts
+¦   ¦   ¦   
+¦   ¦   +---assets
+¦   ¦   +---components
+¦   ¦   ¦   ¦   NotificationBell.tsx
+¦   ¦   ¦   ¦   ThemeToggle.tsx
+¦   ¦   ¦   ¦   
+¦   ¦   ¦   +---audit
+¦   ¦   ¦   +---auth
+¦   ¦   ¦   +---common
+¦   ¦   ¦   ¦       SeverityBadge.tsx
+¦   ¦   ¦   ¦       
+¦   ¦   ¦   +---dashboard
+¦   ¦   ¦   ¦       ApiMonitorChart.tsx
+¦   ¦   ¦   ¦       QuickActions.tsx
+¦   ¦   ¦   ¦       RecentActivity.tsx
+¦   ¦   ¦   ¦       RulesEngineChart.tsx
+¦   ¦   ¦   ¦       StatsCard.tsx
+¦   ¦   ¦   ¦       
+¦   ¦   ¦   +---findings
+¦   ¦   ¦   ¦       FindingList.tsx
+¦   ¦   ¦   ¦       
+¦   ¦   ¦   +---layout
+¦   ¦   ¦   ¦       MainLayout.tsx
+¦   ¦   ¦   ¦       MobileMenu.tsx
+¦   ¦   ¦   ¦       Sidebar.tsx
+¦   ¦   ¦   ¦       TopBar.tsx
+¦   ¦   ¦   ¦       
+¦   ¦   ¦   +---medical
+¦   ¦   ¦   +---reports
+¦   ¦   ¦   +---rules
+¦   ¦   ¦   +---security
+¦   ¦   ¦   +---users
+¦   ¦   ¦           UserList.tsx
+¦   ¦   ¦           
+¦   ¦   +---context
+¦   ¦   ¦       ThemeContext.tsx
+¦   ¦   ¦       
+¦   ¦   +---hooks
+¦   ¦   ¦       index.ts
+¦   ¦   ¦       
+¦   ¦   +---pages
+¦   ¦   ¦       AIControlCenter.tsx
+¦   ¦   ¦       ApiMonitorPage.tsx
+¦   ¦   ¦       AuditLogsPage.tsx
+¦   ¦   ¦       Companies.tsx
+¦   ¦   ¦       DashboardPage.tsx
+¦   ¦   ¦       FindingsPage.tsx
+¦   ¦   ¦       ForgotPasswordPage.tsx
+¦   ¦   ¦       LoginPage.tsx
+¦   ¦   ¦       MedicalReportsPage.tsx
+¦   ¦   ¦       ProfilePage.tsx
+¦   ¦   ¦       ReportsPage.tsx
+¦   ¦   ¦       Revenue.tsx
+¦   ¦   ¦       RolesPage.tsx
+¦   ¦   ¦       RulesPage.tsx
+¦   ¦   ¦       SecurityEventsPage.tsx
+¦   ¦   ¦       SettingsPage.tsx
+¦   ¦   ¦       Subscriptions.tsx
+¦   ¦   ¦       SupportCenter.tsx
+¦   ¦   ¦       SystemMonitoring.tsx
+¦   ¦   ¦       UsersPage.tsx
+¦   ¦   ¦       
+¦   ¦   +---services
+¦   ¦   ¦       aiService.ts
+¦   ¦   ¦       api.ts
+¦   ¦   ¦       auditService.ts
+¦   ¦   ¦       authService.ts
+¦   ¦   ¦       companyService.ts
+¦   ¦   ¦       monitoringService.ts
+¦   ¦   ¦       revenueService.ts
+¦   ¦   ¦       securityService.ts
+¦   ¦   ¦       subscriptionService.ts
+¦   ¦   ¦       supportService.ts
+¦   ¦   ¦       websocket.ts
+¦   ¦   ¦       
+¦   ¦   +---store
+¦   ¦   ¦   ¦   index.ts
+¦   ¦   ¦   ¦   
+¦   ¦   ¦   +---slices
+¦   ¦   ¦   ¦       authSlice.ts
+¦   ¦   ¦   ¦       notificationSlice.ts
+¦   ¦   ¦   ¦       
+¦   ¦   ¦   +---{slices}
+¦   ¦   +---types
+¦   ¦   ¦       company.ts
+¦   ¦   ¦       index.ts
+¦   ¦   ¦       revenue.ts
+¦   ¦   ¦       subscription.ts
+¦   ¦   ¦       ticket.ts
+¦   ¦   ¦       
+¦   ¦   +---utils
+¦   +---temp_tests_backup
+¦   +---test-results
+¦   ¦   +---example-get-started-link-chromium
+¦   ¦   ¦       error-context.md
+¦   ¦   ¦       
+¦   ¦   +---example-get-started-link-firefox
+¦   ¦   ¦       error-context.md
+¦   ¦   ¦       
+¦   ¦   +---example-get-started-link-webkit
+¦   ¦   ¦       error-context.md
+¦   ¦   ¦       
+¦   ¦   +---example-has-title-chromium
+¦   ¦   ¦       error-context.md
+¦   ¦   ¦       
+¦   ¦   +---example-has-title-firefox
+¦   ¦   ¦       error-context.md
+¦   ¦   ¦       
+¦   ¦   +---example-has-title-webkit
+¦   ¦           error-context.md
+¦   ¦           
+¦   +---tests
+¦           dashboard.spec.ts
+¦           login.spec.ts
+¦           
++---nginx
+        nginx.conf
+        

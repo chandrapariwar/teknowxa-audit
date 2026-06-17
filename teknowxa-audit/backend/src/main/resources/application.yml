@@ -1,0 +1,376 @@
+spring:
+  autoconfigure:
+    exclude: org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration
+
+  application:
+    name: teknowxa-audit
+
+  profiles:
+    active: dev
+  datasource:
+    url: jdbc:postgresql://localhost:5432/teknowxa_audit
+    username: postgres
+    password: pass1234
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+        default_schema: public
+    open-in-view: false
+
+  flyway:
+    enabled: false
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: karnankur037@gmail.com
+    password: fxsa fvia rkwj wyma
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+          connectiontimeout: 5000
+          timeout: 5000
+          writetimeout: 5000
+
+jwt:
+  secret: +seli/YnvMbWl3n8dkrm0crdbLxTRHgrLb56eD3RZ24=
+  expiration: 86400000
+  refresh-expiration: 604800000
+
+minio:
+  endpoint: http://localhost:9000
+  access-key: minioadmin
+  secret-key: minioadmin
+  bucket-name: teknowxa-audit
+
+app:
+  frontend-url: http://localhost:3000
+  backend-url: http://localhost:8080
+  base-url: http://localhost:3000
+
+logging:
+  level:
+    org.hibernate: WARN
+    org.springframework.web: INFO
+    org.springframework.security: DEBUG
+    com.teknowxa.audit: DEBUG
+
+server:
+  port: 8080
+  error:
+    include-message: always
+    include-binding-errors: always
+#spring:
+#  application:
+#    name: teknowxa-audit
+#
+#  profiles:
+#    active: ${SPRING_PROFILES_ACTIVE:dev}
+#
+#  datasource:
+#    url: ${DB_URL:jdbc:postgresql://localhost:5432/teknowxa_audit}
+#    username: ${DB_USERNAME:postgres}
+#    password: ${DB_PASSWORD:pass1234}
+#    driver-class-name: org.postgresql.Driver
+#
+#  jpa:
+#    hibernate:
+#      ddl-auto: none
+#    show-sql: true
+#    properties:
+#      hibernate:
+#        dialect: org.hibernate.dialect.PostgreSQLDialect
+#        format_sql: true
+#        default_schema: public
+#    open-in-view: false
+#
+#  flyway:
+#    enabled: true
+#    locations: classpath:db/migration
+#    baseline-on-migrate: true
+#    validate-on-migrate: false
+#
+## JWT Configuration
+#jwt:
+#  secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+#  expiration: 86400000  # 24 hours in milliseconds
+#  refresh-expiration: 604800000  # 7 days in milliseconds
+#
+## MinIO Configuration (Object Storage)
+#minio:
+#  endpoint: http://localhost:9000
+#  access-key: minioadmin
+#  secret-key: minioadmin
+#  bucket-name: teknowxa-audit
+#
+#logging:
+#  level:
+#    org.hibernate: WARN
+#    org.springframework.web: INFO
+#    com.teknowxa.audit: DEBUG
+
+
+#spring:
+#  application:
+#    name: teknowxa-audit
+#
+#  profiles:
+#    active: ${SPRING_PROFILES_ACTIVE:dev}
+#
+#  datasource:
+#    url: ${DB_URL:jdbc:postgresql://localhost:5432/teknowxa_audit}
+#    username: ${DB_USERNAME:postgres}
+#    password: ${DB_PASSWORD:pass1234}
+#    driver-class-name: org.postgresql.Driver
+#
+#  jpa:
+#    hibernate:
+#      ddl-auto: none
+#    show-sql: true
+#    properties:
+#      hibernate:
+#        dialect: org.hibernate.dialect.PostgreSQLDialect
+#        format_sql: true
+#        default_schema: public
+#    open-in-view: false
+#
+#  flyway:
+#    enabled: true
+#    locations: classpath:db/migration
+#    baseline-on-migrate: true
+#    validate-on-migrate: false
+#
+## JWT Configuration
+#jwt:
+#  secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+#  expiration: 86400000  # 24 hours in milliseconds
+#  refresh-expiration: 604800000  # 7 days in milliseconds
+#
+#logging:
+#  level:
+#    org.hibernate: WARN
+#    org.springframework.web: INFO
+#    com.teknowxa.audit: DEBUG
+
+
+
+#spring:
+#  application:
+#    name: teknowxa-audit
+#
+#  profiles:
+#    active: ${SPRING_PROFILES_ACTIVE:dev}
+#
+#  datasource:
+#    url: ${DB_URL:jdbc:postgresql://localhost:5432/teknowxa_audit}
+#    username: ${DB_USERNAME:postgres}
+#    password: ${DB_PASSWORD:pass1234}
+#    driver-class-name: org.postgresql.Driver
+#
+#  jpa:
+#    hibernate:
+#      ddl-auto: none  # 🔥 CHANGE THIS FROM 'validate' TO 'none'
+#    show-sql: true
+#    properties:
+#      hibernate:
+#        dialect: org.hibernate.dialect.PostgreSQLDialect
+#        format_sql: true
+#        default_schema: public
+#    open-in-view: false
+#
+#  flyway:
+#    enabled: true
+#    locations: classpath:db/migration
+#    baseline-on-migrate: true
+#    validate-on-migrate: false  # 🔥 ADD THIS LINE
+#
+#logging:
+#  level:
+#    org.hibernate: WARN
+#    org.springframework.web: INFO
+#    com.teknowxa.audit: DEBUG
+#
+##spring:
+##  application:
+##    name: teknowxa-audit
+##
+##  profiles:
+##    active: ${SPRING_PROFILES_ACTIVE:dev}
+##
+##  datasource:
+##    url: ${DB_URL:jdbc:postgresql://localhost:5432/teknowxa_audit}
+##    username: ${DB_USERNAME:postgres}
+##    password: ${DB_PASSWORD:pass1234}
+##    driver-class-name: org.postgresql.Driver
+##
+##  jpa:
+##    hibernate:
+##      ddl-auto: validate   # production safe (Flyway use ho raha hai)
+##    show-sql: true
+##    properties:
+##      hibernate:
+##        dialect: org.hibernate.dialect.PostgreSQLDialect
+##        format_sql: true
+##        default_schema: public
+##
+##  flyway:
+##    enabled: true
+##    locations: classpath:db/migration
+##    baseline-on-migrate: true   # ⭐ important when DB already has tables
+##    validate-on-migrate: true
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+##spring:
+##  application:
+##    name: teknowxa-audit
+##
+##  profiles:
+##    active: ${SPRING_PROFILES_ACTIVE:dev}
+##
+##  datasource:
+##    url: ${DB_URL:jdbc:postgresql://localhost:5432/teknowxa_audit}
+##    username: ${DB_USERNAME:postgres}
+##    password: ${DB_PASSWORD:pass1234}
+##    driver-class-name: org.postgresql.Driver
+##    hikari:
+##      maximum-pool-size: 20
+##      minimum-idle: 5
+##      connection-timeout: 30000
+##      idle-timeout: 600000
+##      max-lifetime: 1800000
+##
+##  jpa:
+##    hibernate:
+##      ddl-auto: validate
+##    show-sql: false
+##    properties:
+##      hibernate:
+##        dialect: org.hibernate.dialect.PostgreSQLDialect
+##        format_sql: true
+##        default_schema: public
+##
+##  flyway:
+##    enabled: true
+##    locations: classpath:db/migration
+##    baseline-on-migrate: true
+##
+##  data:
+##    redis:
+##      host: ${REDIS_HOST:localhost}
+##      port: ${REDIS_PORT:6379}
+##      password: ${REDIS_PASSWORD:}
+##      timeout: 2000ms
+##
+##  rabbitmq:
+##    host: ${RABBITMQ_HOST:localhost}
+##    port: ${RABBITMQ_PORT:5672}
+##    username: ${RABBITMQ_USERNAME:guest}
+##    password: ${RABBITMQ_PASSWORD:guest}
+##    virtual-host: /
+##
+##  mail:
+##    host: ${MAIL_HOST:smtp.gmail.com}
+##    port: ${MAIL_PORT:587}
+##    username: ${MAIL_USERNAME:}
+##    password: ${MAIL_PASSWORD:}
+##    properties:
+##      mail:
+##        smtp:
+##          auth: true
+##          starttls:
+##            enable: true
+##
+##  servlet:
+##    multipart:
+##      max-file-size: 50MB
+##      max-request-size: 50MB
+##
+##  cache:
+##    type: redis
+##    redis:
+##      time-to-live: 600000
+##
+##server:
+##  port: ${SERVER_PORT:8080}
+##  servlet:
+##    context-path: /api
+##  compression:
+##    enabled: true
+##  error:
+##    include-message: always
+##    include-binding-errors: always
+##
+### JWT Configuration
+##jwt:
+##  secret: ${JWT_SECRET:teknowxa-audit-super-secret-key-2024-enterprise-platform-secure}
+##  expiration: ${JWT_EXPIRATION:86400000}       # 24 hours in ms
+##  refresh-expiration: ${JWT_REFRESH_EXPIRATION:604800000}  # 7 days in ms
+##
+### MinIO Configuration
+##minio:
+##  endpoint: ${MINIO_ENDPOINT:http://localhost:9000}
+##  access-key: ${MINIO_ACCESS_KEY:minioadmin}
+##  secret-key: ${MINIO_SECRET_KEY:minioadmin}
+##  bucket-name: ${MINIO_BUCKET:teknowxa-audit}
+##
+### Application Config
+##app:
+##  cors:
+##    allowed-origins: ${CORS_ORIGINS:http://localhost:3000,http://localhost:3001}
+##  pagination:
+##    default-page-size: 20
+##    max-page-size: 100
+##  security:
+##    max-failed-login-attempts: 5
+##    lockout-duration-minutes: 30
+##    brute-force-window-minutes: 15
+##
+### Springdoc / Swagger
+##springdoc:
+##  api-docs:
+##    path: /v3/api-docs
+##  swagger-ui:
+##    path: /swagger-ui.html
+##    operationsSorter: method
+##
+### Actuator
+##management:
+##  endpoints:
+##    web:
+##      exposure:
+##        include: health,info,metrics,prometheus
+##  endpoint:
+##    health:
+##      show-details: always
+##  metrics:
+##    export:
+##      prometheus:
+##        enabled: true
+##
+##logging:
+##  level:
+##    com.teknowxa: DEBUG
+##    org.springframework.security: INFO
+##    org.hibernate.SQL: DEBUG
+##  pattern:
+##    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
